@@ -11,6 +11,11 @@ const firebaseConfig = {
   appId: "1:257567218569:web:a2ab0d55721e7bdb8ddf58",
   measurementId: "G-MNP652PM0H"
 };
+// const firebaseConfig = {
+//   apiKey: process.env.NEXT_PUBLIC_FIREBASE_API_KEY,
+//   authDomain: process.env.NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN,
+//   projectId: process.env.NEXT_PUBLIC_FIREBASE_PROJECT_ID,
+// };
 
 // Initialize Firebase
 const app = initializeApp(firebaseConfig);
